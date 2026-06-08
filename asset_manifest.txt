@@ -1,0 +1,67 @@
+GitHub flat upload package
+files: 67
+assets: 63
+
+asset_001.png <- ../H5素材库/05_H5背景/bg_01_diary-cover_blank.png
+asset_002.png <- ../H5素材库/05_H5背景/bg_06_fragrance-garden_glow.png
+asset_003.png <- ../H5素材库/05_H5背景/bg_07_laundry-basket_interaction.png
+asset_004.png <- ../H5素材库/05_H5背景/bg_08_nature-branch_blank.png
+asset_005.png <- ../H5素材库/05_H5背景/bg_09_lined-diary-page_blank.png
+asset_006.png <- ../H5素材库/05_H5背景/bg_10_fragrance-garden_glow_alt.png
+asset_007.mp3 <- ../H5素材库/06_音频音效/sfx_pop_tiny.mp3
+asset_008.mp3 <- ../H5素材库/06_音频音效/sfx_short_transition_02.mp3
+asset_009.m4a <- ../H5素材库/06_音频音效/sfx_washing-machine_loop.m4a
+asset_010.wav <- ../H5素材库/06_音频音效/sfx_xylophone_click.wav
+asset_011.png <- ../素材/mmexport1780723330946_CocoAI_20260606_132233_1.png
+asset_012.png <- ../素材/mmexport1780723330946_CocoAI_20260606_132233_2.png
+asset_013.png <- ../素材/task-mq0glgqct30fg-2.PNG
+asset_014.png <- ../素材/task-mq0hskbuyu0je-2.PNG
+asset_015.png <- ../素材/新增素材/task-mq08eoet1ri76-2.PNG
+asset_016.png <- ../素材/新增素材/task-mq08f33h266aw-2.PNG
+asset_017.png <- ../素材/新增素材/task-mq08fb7d3avw6-2.PNG
+asset_018.png <- ../素材/新增素材/task-mq08x09a73j90-2.PNG
+asset_019.png <- ../素材/新增素材/task-mq08yrmk8el0a-2.PNG
+asset_020.png <- ../素材/新增素材/task-mq08z1i8971ac-2.PNG
+asset_021.png <- ../素材/新增素材/task-mq093rozboq2p-2.PNG
+asset_022.png <- ../素材/新增素材/task-mq0974clendgm (1)-2.PNG
+asset_023.png <- ../素材/新增素材/task-mq09af35gxln7-2.PNG
+asset_024.png <- ../素材/新增素材/task-mq09bu6yhl8q6-2.PNG
+asset_025.png <- ../素材/新增素材2/huaban-5578691857.png
+asset_026.png <- ../素材/新增素材2/task-mq094em8cyx7v-2.PNG
+asset_027.png <- ../素材/新增素材2/task-mq0cq7byk2i5n-2.PNG
+asset_028.png <- ../素材/新增素材2/task-mq0gfus7r0ll0-2.PNG
+asset_029.png <- ../素材/新增素材2/task-mq0glu5ou69jd-2.PNG
+asset_030.png <- ../素材/新增素材2/task-mq0gqw32vgesi-2.PNG
+asset_031.png <- ../素材/新增素材2/task-mq0h8u1qww24y-2.PNG
+asset_032.png <- ../素材/新增素材2/产品_超能洗衣液.PNG
+asset_033.png <- ../素材/新增素材2/已生成图像 1-2.PNG
+asset_034.png <- ../素材/新增素材2/按钮_开启.png
+asset_035.png <- ../素材/新增素材2/按钮_生成日记卡.png
+asset_036.png <- ../素材/裁剪完毕/人物_害怕捂嘴女孩.png
+asset_037.png <- ../素材/裁剪完毕/人物_开心握拳女孩.png
+asset_038.png <- ../素材/裁剪完毕/人物_抓狂焦虑女孩.png
+asset_039.png <- ../素材/裁剪完毕/人物_疑惑思考女孩.png
+asset_040.png <- ../素材/裁剪完毕/人物_趴桌书写女孩.png
+asset_041.png <- ../素材/裁剪完毕/人物_闭眼闻香女孩.png
+asset_042.png <- ../素材/裁剪完毕/家务_脏衣篮.png
+asset_043.png <- ../素材/裁剪完毕/家居_窗台绿植书本.png
+asset_044.png <- ../素材/裁剪完毕/服装_浅蓝运动外套手绘.png
+asset_045.png <- ../素材/裁剪完毕/服装_白衬衫手绘.png
+asset_046.png <- ../素材/裁剪完毕/服装_碎花连衣裙手绘.png
+asset_047.png <- ../素材/裁剪完毕/植物标签_绿叶.png
+asset_048.png <- ../素材/裁剪完毕/气味线_绿色波纹.png
+asset_049.png <- ../素材/裁剪完毕/污渍_彩色印迹.png
+asset_050.png <- ../素材/裁剪完毕/污渍_棕色斑点.png
+asset_051.png <- ../素材/裁剪完毕/污渍_棕色泥渍.png
+asset_052.png <- ../素材/裁剪完毕/污渍_灰色烟雾水渍.png
+asset_053.png <- ../素材/裁剪完毕/污渍_金黄色油渍.png
+asset_054.png <- ../素材/裁剪完毕/状态章_洁净完成.png
+asset_055.png <- ../素材/裁剪完毕/状态章_留香成功.png
+asset_056.png <- ../素材/裁剪完毕/花卉标签_中国白兰.png
+asset_057.png <- ../素材/裁剪完毕/花卉标签_印度晚香玉.png
+asset_058.png <- ../素材/裁剪完毕/花卉标签_水仙.png
+asset_059.png <- ../素材/裁剪完毕/花卉标签_玫瑰.png
+asset_060.png <- ../素材/裁剪完毕/花卉标签_白鸢尾.png
+asset_061.png <- ../素材/裁剪完毕/装饰标签_横幅丝带.png
+asset_062.mp3 <- ../素材/音频与音效/111222.mp3
+asset_063.mp3 <- ../素材/音频与音效/成功.mp3

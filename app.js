@@ -4,12 +4,12 @@ const dots = [...document.querySelectorAll(".progress-dots span")];
 const soundToggle = document.querySelector("[data-sound-toggle]");
 
 const audio = {
-  bgm: new Audio("素材/音频与音效/111222.mp3"),
-  click: new Audio("H5素材库/06_音频音效/sfx_xylophone_click.wav"),
-  turn: new Audio("H5素材库/06_音频音效/sfx_short_transition_02.mp3"),
-  pop: new Audio("H5素材库/06_音频音效/sfx_pop_tiny.mp3"),
-  success: new Audio("素材/音频与音效/成功.mp3"),
-  wash: new Audio("H5素材库/06_音频音效/sfx_washing-machine_loop.m4a")
+  bgm: new Audio("asset_062.mp3"),
+  click: new Audio("asset_010.wav"),
+  turn: new Audio("asset_008.mp3"),
+  pop: new Audio("asset_007.mp3"),
+  success: new Audio("asset_063.mp3"),
+  wash: new Audio("asset_009.m4a")
 };
 
 let currentScene = 0;

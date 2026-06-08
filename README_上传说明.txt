@@ -1,0 +1,1 @@
+GitHub网页上传说明：打开本文件夹，选择里面所有文件（不要只上传zip），拖到GitHub仓库上传页面。\n入口文件是 index.html。所有图片、音乐、CSS、JS 都已平铺在同一级目录，路径已改好。\n如果用GitHub Pages，请确保 index.html 在仓库根目录或 Pages 指定目录根部。\n

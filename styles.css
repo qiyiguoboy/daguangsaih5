@@ -387,27 +387,27 @@ img {
 }
 
 .page-bg {
-  background-image: url("H5素材库/05_H5背景/bg_09_lined-diary-page_blank.png");
+  background-image: url("asset_005.png");
 }
 
 .scene-cover {
-  background-image: url("H5素材库/05_H5背景/bg_01_diary-cover_blank.png");
+  background-image: url("asset_001.png");
 }
 
 .laundry-bg {
-  background-image: url("H5素材库/05_H5背景/bg_07_laundry-basket_interaction.png");
+  background-image: url("asset_003.png");
 }
 
 .garden-bg {
-  background-image: url("H5素材库/05_H5背景/bg_06_fragrance-garden_glow.png");
+  background-image: url("asset_002.png");
 }
 
 .nature-bg {
-  background-image: url("H5素材库/05_H5背景/bg_08_nature-branch_blank.png");
+  background-image: url("asset_004.png");
 }
 
 .final-bg {
-  background-image: url("H5素材库/05_H5背景/bg_10_fragrance-garden_glow_alt.png");
+  background-image: url("asset_006.png");
 }
 
 .sound-toggle {
